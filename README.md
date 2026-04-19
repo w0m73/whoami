@@ -10,9 +10,9 @@ Segurança defensiva com foco em infraestruturas críticas (IT/OT) e análise de
 
 ### 🏗️ Current Project: ADDL (Adversarial Detection Design Lab)
 O **ADDL** é meu laboratório de simulação de ataques, onde o foco não é apenas observar, mas **validar**.
-- **Simulação Adversarial:** Execução de ataques controlados com ferramentas como *OpenClaw* e canários.
+- **Simulação Adversarial:** Execução de ataques controlados com ferramentas como *OpenClaw* e Atomic Red Team.
 - **Engenharia de Detecção:** Desenvolvimento e refinamento de regras baseadas em comportamentos reais.
-- **Continuous Detection Lifecycle:** Ciclo de ataque, detecção, ajuste e reteste (The Hermes Approach).
+- **Continuous Detection Lifecycle:** Ciclo de ataque, detecção, ajuste e reteste.
 
 ### 🛠️ Stack & Expertise
 - **Defensive:** SOC Operations, Incident Response, Threat Hunting.
